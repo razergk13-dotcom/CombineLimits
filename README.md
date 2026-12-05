@@ -56,7 +56,6 @@ Type your questions or coding requests into the orange-marked input field at the
 | `/chat N` | Switch to another conversation |
 | `/delchat N` | Delete a conversation |
 | `exit` | Close CombineLimits |
-| `quit` | Close CombineLimits |
 
 Replace `N` with the conversation number displayed in the sidebar.
 
